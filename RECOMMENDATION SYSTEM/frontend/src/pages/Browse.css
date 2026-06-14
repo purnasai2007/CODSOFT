@@ -1,0 +1,107 @@
+.browse-page { padding: 40px 0 80px; }
+
+.gradient-text {
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.browse-header { margin-bottom: 32px; }
+.browse-header h1 { margin-bottom: 8px; }
+
+/* Filters */
+.filters {
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  transition: var(--transition-fast);
+}
+.search-wrap:focus-within {
+  border-color: rgba(124,58,237,0.4);
+  box-shadow: 0 0 0 3px rgba(124,58,237,0.1);
+}
+
+.search-icon { font-size: 1.1rem; flex-shrink: 0; }
+
+.search-input {
+  flex: 1;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+}
+.search-input::placeholder { color: var(--text-muted); }
+
+.search-clear {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: inherit;
+  transition: var(--transition-fast);
+}
+.search-clear:hover { color: var(--text-primary); background: rgba(255,255,255,0.06); }
+
+.genre-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.genre-chip {
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--glass-border);
+  background: rgba(255,255,255,0.03);
+  color: var(--text-secondary);
+  font-family: inherit;
+  transition: var(--transition-fast);
+}
+.genre-chip:hover { color: var(--text-primary); border-color: rgba(124,58,237,0.3); }
+.genre-chip.active {
+  background: rgba(124,58,237,0.15);
+  color: #c084fc;
+  border-color: rgba(124,58,237,0.4);
+}
+
+/* Count */
+.browse-count {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+.browse-count strong { color: var(--text-secondary); }
+
+/* Empty */
+.browse-empty {
+  text-align: center;
+  padding: 80px 0;
+  font-size: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.browse-empty p { font-size: 0.95rem; }

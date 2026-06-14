@@ -1,0 +1,61 @@
+movieId,title,genres,year,avgRating
+1,The Shawshank Redemption,Drama,1994,9.3
+2,The Godfather,Crime|Drama,1972,9.2
+3,The Dark Knight,Action|Crime|Drama,2008,9.0
+4,The Godfather Part II,Crime|Drama,1974,9.0
+5,12 Angry Men,Crime|Drama,1957,9.0
+6,Schindler's List,Biography|Drama|History,1993,9.0
+7,The Lord of the Rings: The Return of the King,Action|Adventure|Drama,2003,9.0
+8,Pulp Fiction,Crime|Drama|Thriller,1994,8.9
+9,The Lord of the Rings: The Fellowship of the Ring,Action|Adventure|Drama,2001,8.8
+10,The Good the Bad and the Ugly,Adventure|Western,1966,8.8
+11,Forrest Gump,Drama|Romance,1994,8.8
+12,Fight Club,Drama|Thriller,1999,8.8
+13,Inception,Action|Adventure|Sci-Fi|Thriller,2010,8.8
+14,The Lord of the Rings: The Two Towers,Action|Adventure|Drama,2002,8.7
+15,The Matrix,Action|Sci-Fi,1999,8.7
+16,GoodFellas,Biography|Crime|Drama,1990,8.7
+17,One Flew Over the Cuckoos Nest,Drama,1975,8.7
+18,Seven Samurai,Action|Adventure|Drama,1954,8.6
+19,Interstellar,Adventure|Drama|Sci-Fi,2014,8.6
+20,City of God,Crime|Drama,2002,8.6
+21,The Silence of the Lambs,Crime|Horror|Thriller,1991,8.6
+22,Saving Private Ryan,Drama|War,1998,8.6
+23,Parasite,Comedy|Drama|Thriller,2019,8.5
+24,The Green Mile,Crime|Drama|Fantasy,1999,8.6
+25,Gladiator,Action|Adventure|Drama,2000,8.5
+26,The Pianist,Biography|Drama|Music|War,2002,8.5
+27,The Departed,Crime|Drama|Thriller,2006,8.5
+28,Whiplash,Drama|Music,2014,8.5
+29,The Prestige,Drama|Mystery|Sci-Fi|Thriller,2006,8.5
+30,The Lion King,Animation|Adventure|Drama,1994,8.5
+31,Avengers: Endgame,Action|Adventure|Drama|Sci-Fi,2019,8.4
+32,The Avengers,Action|Adventure|Sci-Fi|Thriller,2012,8.0
+33,Toy Story,Animation|Adventure|Comedy,1995,8.3
+34,Coco,Animation|Adventure|Family|Fantasy|Music,2017,8.4
+35,Spider-Man: Into the Spider-Verse,Animation|Action|Adventure|Sci-Fi,2018,8.4
+36,WALL-E,Animation|Adventure|Family|Sci-Fi,2008,8.4
+37,Up,Animation|Adventure|Comedy|Drama|Family,2009,8.3
+38,The Grand Budapest Hotel,Adventure|Comedy|Crime,2014,8.1
+39,Knives Out,Comedy|Crime|Drama|Mystery|Thriller,2019,7.9
+40,Get Out,Horror|Mystery|Thriller,2017,7.7
+41,Mad Max: Fury Road,Action|Adventure|Sci-Fi|Thriller,2015,8.1
+42,John Wick,Action|Crime|Thriller,2014,7.4
+43,Blade Runner 2049,Drama|Mystery|Sci-Fi|Thriller,2017,8.0
+44,Arrival,Drama|Mystery|Sci-Fi|Thriller,2016,7.9
+45,Ex Machina,Drama|Mystery|Sci-Fi|Thriller,2014,7.7
+46,Her,Drama|Romance|Sci-Fi,2013,8.0
+47,Eternal Sunshine of the Spotless Mind,Drama|Romance|Sci-Fi,2004,8.3
+48,La La Land,Comedy|Drama|Music|Romance,2016,8.0
+49,Bohemian Rhapsody,Biography|Drama|Music,2018,7.9
+50,A Beautiful Mind,Biography|Drama|Mystery,2001,8.2
+51,Dune,Action|Adventure|Drama|Sci-Fi,2021,8.0
+52,No Country for Old Men,Crime|Drama|Thriller,2007,8.2
+53,There Will Be Blood,Drama,2007,8.2
+54,The Revenant,Action|Adventure|Biography|Drama,2015,8.0
+55,Joker,Crime|Drama|Thriller,2019,8.4
+56,1917,Drama|War,2019,8.3
+57,Dunkirk,Action|Drama|History|War,2017,7.9
+58,Tenet,Action|Mystery|Sci-Fi|Thriller,2020,7.4
+59,Memento,Mystery|Thriller,2000,8.4
+60,Oldboy,Action|Drama|Mystery|Thriller,2003,8.1
