@@ -1,16 +1,33 @@
-# React + Vite
+# 🎬 Movie Recommender Frontend (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the frontend client for the Movie Recommendation System, built using React 19 and Vite.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Quick Start
 
-## React Compiler
+1. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. **Run Dev Server:**
+   ```bash
+   npm run dev
+   ```
 
-## Expanding the ESLint configuration
+3. **Verify API URL:**
+   The frontend communicates with the FastAPI backend running at `http://127.0.0.1:8000` by default. Ensure the backend is active before running the frontend.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Features
+
+- **Search & Filter:** Browse movies by genre or search by keywords.
+- **Rating Submissions:** Submit star ratings for movies to influence collaborative filtering recommendations.
+- **Three Recommendation Modes:**
+  - **Content-Based:** Recommendations based on movie attributes (genre and description).
+  - **Collaborative:** Personalized recommendations based on similar user tastes.
+  - **Hybrid:** Balanced recommendations combining both content attributes and user similarities.
+
+For complete project details, including backend setup and algorithm explanations, refer to the [Main Project README](file:///C:/Users/Purna/OneDrive/Desktop/PROJECTS1/RECOMMENDATION%20SYSTEM/README.md).
